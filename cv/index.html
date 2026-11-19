@@ -27,14 +27,6 @@ A&#43;课程：数据结构，计算机网络，操作系统
 
 
 
-个人维护项目
-搭建了一套完整的量化交易方案，目前正在稳定运行当中。
-
-binance websocket数据不间断获取
-数据库的搭建 PostgreSQL
-因子生成
-交易评估
-
 工作经历
 
 StorageX.ai 无锡 软件开发 | 2022/05 &ndash; Now
@@ -67,12 +59,11 @@ AI编译器 相关技术栈(MLIR,LLVM,TVM,CMake,Ninja,gRPC等)
 
 
 <meta property="og:url" content="/cv/">
-  <meta property="og:title" content="CV">
-  <meta property="og:description" content="About Me 教育 硕士 江南大学（无锡） | 2017/09 – 2020/06
+	<meta property="og:title" content="CV">
+	<meta property="og:description" content="About Me 教育 硕士 江南大学（无锡） | 2017/09 – 2020/06
 计算机科学与技术
 Top 1% A&#43;课程: 计算机视觉，计算机组成原理，高级数据结构，高级计算机系统 本科 常熟理工学院（苏州） | 2015/09 – 2017/06
-Top 1% A&#43;课程：数据结构，计算机网络，操作系统 个人维护项目 搭建了一套完整的量化交易方案，目前正在稳定运行当中。
-binance websocket数据不间断获取 数据库的搭建 PostgreSQL 因子生成 交易评估 工作经历 StorageX.ai 无锡 软件开发 | 2022/05 – Now
+Top 1% A&#43;课程：数据结构，计算机网络，操作系统 工作经历 StorageX.ai 无锡 软件开发 | 2022/05 – Now
 基于FPGA的llm(including llama, deepseek)系列模型全生态实现 (Python, Gradio, Pybind, RAG, Triton, CUDA)
 基于公司硬件实现的llm模型的算子，在硬件平台上跑llama系列模型，将硬件暴露出来的接口用python进行绑定，从而实现与gradio可视化进行结合，形成一套完整的llm应用。
 对llama模型进行分析每一层每一个算子的具体实现，将其实现以及测试用例提供给硬件实现。 针对硬件提供的llama模型的实现,编写C&#43;&#43;层的驱动程序，用python ctypes去绑定其接口，然后实现python层面的调用。 由于tokenizer C&#43;&#43;实现比较困难，因此用python去调tokenizer然后将token的idx索引传递给封装好的方法，方法拿到idx首先拿到embedding然后传进硬件平台，然后得到硬件的结果，进行取最大值或者sample然后decode输出，从而得到模型结果。 Soc相关研究以及开发（LLVM、spike）
@@ -80,19 +71,18 @@ binance websocket数据不间断获取 数据库的搭建 PostgreSQL 因子生�
 将深度学习模型如tensorflow或pytorch通过MLIR转为高阶IR，并对IR进行分析pass编写，优化，去除dead code等操作，转成精简的MLIR并进一步下沉到llvm IR，并通过xilinx的工具进一步交叉编译为AIE的可执行文件，整个项目属于开创性的工作，首次打通了模型到FPGA的运行流程，缺点是严重依赖xilinx的Compiler的支持。
 打通深度学习模型从Pytorch以及Tensorflow到MLIR到FPGA的运行流程. 从MLIR graph到LLVM IR到Binary. 产出一篇专利《一种基于MLIR的FPGA神经网络模型部署方法及装置》 产出一篇专利《一种高效的神经网络模型权重存储方式》，利用zero-copy以及序列化技术加快权重的读取 对LLVM、DALI（NVIDIA）、TVM，triton以及Pytorch源代码进行分析抽象提取供内部项目使用。 针对内部的场景，将模型推理用C&#43;&#43;进行编写，grpc C&#43;&#43; server, 混合Python/C&#43;&#43;编程，利用cython以及ctype进行接口开发，从0到1搭建了公司内部的推理平台。 内部开展C&#43;&#43;培训以及Large Language Model的培训 腾讯 深圳 AI Lab T7 应用研究岗 | 2020/06 – 2022/05
 任务：从序列出发研究蛋白质结构。蛋白质折叠问题是生物里面核心问题，蛋白质结构决定了该蛋白质的功能，而蛋白质序列决定了蛋白质的结构。因此如何从蛋白质序列出发得到蛋白质的结构是生物信息中重要探索方向。针对大量的蛋白质序列，如何将自然语言处理技术应用在蛋白质序列上是一个重要的研究方向。">
-  <meta property="og:locale" content="en">
-  <meta property="og:type" content="article">
+	<meta property="og:locale" content="en">
+	<meta property="og:type" content="article">
 
 
 
 
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="CV">
-  <meta name="twitter:description" content="About Me 教育 硕士 江南大学（无锡） | 2017/09 – 2020/06
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="CV">
+	<meta name="twitter:description" content="About Me 教育 硕士 江南大学（无锡） | 2017/09 – 2020/06
 计算机科学与技术
 Top 1% A&#43;课程: 计算机视觉，计算机组成原理，高级数据结构，高级计算机系统 本科 常熟理工学院（苏州） | 2015/09 – 2017/06
-Top 1% A&#43;课程：数据结构，计算机网络，操作系统 个人维护项目 搭建了一套完整的量化交易方案，目前正在稳定运行当中。
-binance websocket数据不间断获取 数据库的搭建 PostgreSQL 因子生成 交易评估 工作经历 StorageX.ai 无锡 软件开发 | 2022/05 – Now
+Top 1% A&#43;课程：数据结构，计算机网络，操作系统 工作经历 StorageX.ai 无锡 软件开发 | 2022/05 – Now
 基于FPGA的llm(including llama, deepseek)系列模型全生态实现 (Python, Gradio, Pybind, RAG, Triton, CUDA)
 基于公司硬件实现的llm模型的算子，在硬件平台上跑llama系列模型，将硬件暴露出来的接口用python进行绑定，从而实现与gradio可视化进行结合，形成一套完整的llm应用。
 对llama模型进行分析每一层每一个算子的具体实现，将其实现以及测试用例提供给硬件实现。 针对硬件提供的llama模型的实现,编写C&#43;&#43;层的驱动程序，用python ctypes去绑定其接口，然后实现python层面的调用。 由于tokenizer C&#43;&#43;实现比较困难，因此用python去调tokenizer然后将token的idx索引传递给封装好的方法，方法拿到idx首先拿到embedding然后传进硬件平台，然后得到硬件的结果，进行取最大值或者sample然后decode输出，从而得到模型结果。 Soc相关研究以及开发（LLVM、spike）
@@ -104,12 +94,11 @@ binance websocket数据不间断获取 数据库的搭建 PostgreSQL 因子生�
 
 
 
-  <meta itemprop="name" content="CV">
-  <meta itemprop="description" content="About Me 教育 硕士 江南大学（无锡） | 2017/09 – 2020/06
+	<meta itemprop="name" content="CV">
+	<meta itemprop="description" content="About Me 教育 硕士 江南大学（无锡） | 2017/09 – 2020/06
 计算机科学与技术
 Top 1% A&#43;课程: 计算机视觉，计算机组成原理，高级数据结构，高级计算机系统 本科 常熟理工学院（苏州） | 2015/09 – 2017/06
-Top 1% A&#43;课程：数据结构，计算机网络，操作系统 个人维护项目 搭建了一套完整的量化交易方案，目前正在稳定运行当中。
-binance websocket数据不间断获取 数据库的搭建 PostgreSQL 因子生成 交易评估 工作经历 StorageX.ai 无锡 软件开发 | 2022/05 – Now
+Top 1% A&#43;课程：数据结构，计算机网络，操作系统 工作经历 StorageX.ai 无锡 软件开发 | 2022/05 – Now
 基于FPGA的llm(including llama, deepseek)系列模型全生态实现 (Python, Gradio, Pybind, RAG, Triton, CUDA)
 基于公司硬件实现的llm模型的算子，在硬件平台上跑llama系列模型，将硬件暴露出来的接口用python进行绑定，从而实现与gradio可视化进行结合，形成一套完整的llm应用。
 对llama模型进行分析每一层每一个算子的具体实现，将其实现以及测试用例提供给硬件实现。 针对硬件提供的llama模型的实现,编写C&#43;&#43;层的驱动程序，用python ctypes去绑定其接口，然后实现python层面的调用。 由于tokenizer C&#43;&#43;实现比较困难，因此用python去调tokenizer然后将token的idx索引传递给封装好的方法，方法拿到idx首先拿到embedding然后传进硬件平台，然后得到硬件的结果，进行取最大值或者sample然后decode输出，从而得到模型结果。 Soc相关研究以及开发（LLVM、spike）
@@ -117,7 +106,7 @@ binance websocket数据不间断获取 数据库的搭建 PostgreSQL 因子生�
 将深度学习模型如tensorflow或pytorch通过MLIR转为高阶IR，并对IR进行分析pass编写，优化，去除dead code等操作，转成精简的MLIR并进一步下沉到llvm IR，并通过xilinx的工具进一步交叉编译为AIE的可执行文件，整个项目属于开创性的工作，首次打通了模型到FPGA的运行流程，缺点是严重依赖xilinx的Compiler的支持。
 打通深度学习模型从Pytorch以及Tensorflow到MLIR到FPGA的运行流程. 从MLIR graph到LLVM IR到Binary. 产出一篇专利《一种基于MLIR的FPGA神经网络模型部署方法及装置》 产出一篇专利《一种高效的神经网络模型权重存储方式》，利用zero-copy以及序列化技术加快权重的读取 对LLVM、DALI（NVIDIA）、TVM，triton以及Pytorch源代码进行分析抽象提取供内部项目使用。 针对内部的场景，将模型推理用C&#43;&#43;进行编写，grpc C&#43;&#43; server, 混合Python/C&#43;&#43;编程，利用cython以及ctype进行接口开发，从0到1搭建了公司内部的推理平台。 内部开展C&#43;&#43;培训以及Large Language Model的培训 腾讯 深圳 AI Lab T7 应用研究岗 | 2020/06 – 2022/05
 任务：从序列出发研究蛋白质结构。蛋白质折叠问题是生物里面核心问题，蛋白质结构决定了该蛋白质的功能，而蛋白质序列决定了蛋白质的结构。因此如何从蛋白质序列出发得到蛋白质的结构是生物信息中重要探索方向。针对大量的蛋白质序列，如何将自然语言处理技术应用在蛋白质序列上是一个重要的研究方向。">
-  <meta itemprop="wordCount" content="339">
+	<meta itemprop="wordCount" content="331">
 <meta name="referrer" content="no-referrer-when-downgrade" />
 
   <style>
@@ -313,14 +302,6 @@ binance websocket数据不间断获取 数据库的搭建 PostgreSQL 因子生�
 </ul>
 </li>
 </ul>
-<h2 id="个人维护项目">个人维护项目</h2>
-<p>搭建了一套完整的量化交易方案，目前正在稳定运行当中。</p>
-<ol>
-<li>binance websocket数据不间断获取</li>
-<li>数据库的搭建 PostgreSQL</li>
-<li>因子生成</li>
-<li>交易评估</li>
-</ol>
 <h2 id="工作经历">工作经历</h2>
 <hr>
 <p><strong>StorageX.ai 无锡 软件开发</strong> | 2022/05 &ndash; Now<br>
